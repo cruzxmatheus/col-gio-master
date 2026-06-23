@@ -1,2 +1,2 @@
-# col-gio-master
+# colégio-master
 plataforma educacional
